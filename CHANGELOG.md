@@ -1,3 +1,9 @@
+## [1.3.0-dev.3](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-12-16)
+
+### ✨ New Features
+
+* **twitter:** remove first-party promoted posts and ads ([47c4eb9](https://github.com/Leoo0x1/morphe-patches/commit/47c4eb909eeb3bce77a1013b9a70f0919e4fbf3f))
+
 ## [1.3.0-dev.2](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-16)
 
 ### 🐛 Bug Fixes
