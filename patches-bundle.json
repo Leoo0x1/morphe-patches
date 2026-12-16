@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-15T17:00:45",
-  "description": "## [1.2.0](https://github.com/Leoo0x1/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-15)\n\n### ✨ New Features\n\n* **pixelcamera:** add Pixel Camera privacy and hardening patches ([fe2e74d](https://github.com/Leoo0x1/morphe-patches/commit/fe2e74d4177f7b01ce22b5442f918a3b9e0dd716))\n* **pixelcamera:** open system gallery instead of Google Photos ([975141e](https://github.com/Leoo0x1/morphe-patches/commit/975141e14d0145630e291af9cb9cdd6ced5b84b2))\n\n### 🐛 Bug Fixes\n\n* **pixelcamera:** show videos in gallery with image/jpeg intent ([f476484](https://github.com/Leoo0x1/morphe-patches/commit/f4764845e083c82afb1163c8baf2cbf5ed73fadb))",
-  "download_url": "https://github.com/Leoo0x1/morphe-patches/releases/download/v1.2.0/patches-1.2.0.mpp",
+  "created_at": "2026-12-16T17:25:59",
+  "description": "## [1.3.0-dev.1](https://github.com/Leoo0x1/morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-16)\n\n### ✨ New Features\n\n* **twitter:** add X (Twitter) privacy, telemetry and download patches ([07897ab](https://github.com/Leoo0x1/morphe-patches/commit/07897aba90d2063349c81b99c0ce1866f3cb2127))",
+  "download_url": "https://github.com/Leoo0x1/morphe-patches/releases/download/v1.3.0-dev.1/patches-1.3.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.2.0"
+  "version": "1.3.0-dev.1"
 }
