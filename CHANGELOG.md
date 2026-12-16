@@ -1,3 +1,9 @@
+## [1.3.0-dev.1](https://github.com/Leoo0x1/morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-16)
+
+### ✨ New Features
+
+* **twitter:** add X (Twitter) privacy, telemetry and download patches ([07897ab](https://github.com/Leoo0x1/morphe-patches/commit/07897aba90d2063349c81b99c0ce1866f3cb2127))
+
 ## [1.2.0](https://github.com/Leoo0x1/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-15)
 
 ### ✨ New Features
