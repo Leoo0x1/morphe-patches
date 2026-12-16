@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.1** (`dev`) · **38 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.1** (`dev`) · **37 patches** across **3 apps** · back to [README](README.md)
 
 ---
 
@@ -52,7 +52,6 @@
 | Patch | Details |
 |---|---|
 | **Disable Braze SDK** | Prevents Braze from being configured even if the server enables its feature switch by renaming the switch key at every call site, makes the custom event logger a no-op, and disables the Braze WebView, Content Cards, push trampoline and push receiver manifest components. |
-| **Disable Castle fingerprinting SDK** | Stops the Castle device-fingerprinting SDK from being configured and makes createRequestToken return null, so no device signals or risk requests are sent from X's Grok and Jetfuel webviews. |
 | **Disable Datadog logging in ScribeUp** | Stops ScribeUp (X Money) from initialising the Datadog logs SDK and makes its log and exception helpers no-ops, so subscription and payment job details are no longer sent to Datadog. |
 | **Disable Firebase Analytics, Performance and Sessions** | Adds false manifest collection flags for Firebase Analytics, Performance and Sessions, matching the existing disabled Crashlytics flag. FCM push notifications and Firebase Installations keep working. |
 | **Disable Google SSP and GMA ads** | Forces X's Google SSP ad decision to Disabled, disables the DSP and mock-ad flags, and skips MobileAds initialisation so no ad units are requested even if the server changes the feature switch. Local SSP diagnostic, immersive and paid-event/slot-fate scribe switches are turned off too. |

@@ -23,13 +23,13 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.3.0-dev.1](https://github.com/Leoo0x1/morphe-patches/releases/tag/v1.3.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**38 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.3.0-dev.1](https://github.com/Leoo0x1/morphe-patches/releases/tag/v1.3.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**37 patches** across **3 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Discord**](PATCHES.md#discord-comdiscord) | 14 | `351.11 - Stable` | [`com.discord`](https://play.google.com/store/apps/details?id=com.discord) |
 | 2 | [**Pixel Camera**](PATCHES.md#pixel-camera-comgoogleandroidgooglecamera) | 9 | `11.3.038.1034874806.21` | [`com.google.android.GoogleCamera`](https://play.google.com/store/apps/details?id=com.google.android.GoogleCamera) |
-| 3 | [**X (Twitter)**](PATCHES.md#x-twitter-comtwitterandroid) | 14 | `12.51.0-prod.01` | [`com.twitter.android`](https://play.google.com/store/apps/details?id=com.twitter.android) |
+| 3 | [**X (Twitter)**](PATCHES.md#x-twitter-comtwitterandroid) | 13 | `12.51.0-prod.01` | [`com.twitter.android`](https://play.google.com/store/apps/details?id=com.twitter.android) |
 | 4 | [**Universal**](PATCHES.md#universal) | 1 | — | — |
 <!-- PATCHES_END -->
 

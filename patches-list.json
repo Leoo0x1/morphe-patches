@@ -111,33 +111,6 @@
       "options": []
     },
     {
-      "name": "Disable Castle fingerprinting SDK",
-      "description": "Stops the Castle device-fingerprinting SDK from being configured and makes createRequestToken return null, so no device signals or risk requests are sent from X's Grok and Jetfuel webviews.",
-      "default": true,
-      "category": null,
-      "compatiblePackages": [
-        {
-          "packageName": "com.twitter.android",
-          "name": "X (Twitter)",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#000000",
-          "signatures": null,
-          "formFactor": "MOBILE",
-          "targets": [
-            {
-              "version": "12.51.0-prod.01",
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": 29,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "Disable Content Credentials (C2PA)",
       "description": "Forces Pixel Camera's C2PA Content Credentials feature gate off, so the app no longer provisions hardware-backed keys, requests C2PA certificates or timestamps from Google, or embeds Content Credentials metadata in captured media.",
       "default": true,
