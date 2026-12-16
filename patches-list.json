@@ -981,6 +981,33 @@
         }
       ],
       "options": []
+    },
+    {
+      "name": "Remove promoted posts and ads",
+      "description": "Filters X's first-party promoted posts, RTB image ads, promoted trends and promoted event summaries out of every timeline before they reach the UI. Server-delivered ads are removed while normal timeline items keep working.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
     }
   ]
 }

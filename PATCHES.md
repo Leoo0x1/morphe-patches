@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.3.0-dev.2** (`dev`) · **37 patches** across **3 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.2** (`dev`) · **38 patches** across **3 apps** · back to [README](README.md)
 
 ---
 
@@ -64,6 +64,7 @@
 | **Remove device-risk package queries** | Removes the 339 manifest package-visibility queries X uses to probe for VPNs, GPS spoofers, emulators and root managers, so those packages are hidden from the app. A real tradeoff: X's local root/VPN/emulator detection no longer sees those packages. |
 | **Remove legacy permissions** | Removes eight legacy declarations: external storage read/write (already capped at API 32/28), Bluetooth (capped at API 30), Samsung and OPPO launcher badge/settings permissions and alarm scheduling. Nothing used on Android 10+. |
 | **Remove privacy-invasive permissions** | Removes 13 permissions X only needs for advertising ID, Privacy Sandbox, install attribution, promoted notifications, location, contacts, calendar, phone state, screenshot detection and overlay access. Core timeline, DMs, posting, media and push notifications keep working. |
+| **Remove promoted posts and ads** | Filters X's first-party promoted posts, RTB image ads, promoted trends and promoted event summaries out of every timeline before they reach the UI. Server-delivered ads are removed while normal timeline items keep working. |
 
 ---
 
