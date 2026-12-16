@@ -1,3 +1,9 @@
+## [1.3.0-dev.2](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* **twitter:** remove Castle patch that blocks login ([9e31e30](https://github.com/Leoo0x1/morphe-patches/commit/9e31e307e07567a4264dd5ad8d2c2cbf84170e34))
+
 ## [1.3.0-dev.1](https://github.com/Leoo0x1/morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-16)
 
 ### ✨ New Features
