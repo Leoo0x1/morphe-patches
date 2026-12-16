@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.3.0-dev.3",
+  "version": "1.3.0-dev.4",
   "patches": [
     {
       "name": "Block telemetry and AI hosts",
@@ -984,7 +984,7 @@
     },
     {
       "name": "Remove promoted posts and ads",
-      "description": "Filters X's first-party promoted posts, RTB image ads, promoted trends and promoted event summaries out of every timeline before they reach the UI. Server-delivered ads are removed while normal timeline items keep working.",
+      "description": "Filters X's first-party promoted posts, RTB image ads, promoted trends and promoted event summaries out of every timeline, including items nested in timeline modules, before they reach the UI. Server-delivered ads are removed while normal timeline items keep working.",
       "default": true,
       "category": null,
       "compatiblePackages": [

@@ -1,3 +1,9 @@
+## [1.3.0-dev.4](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* **twitter:** filter promoted ads nested in timeline modules ([a40d36a](https://github.com/Leoo0x1/morphe-patches/commit/a40d36ad8f1d0cd6f1df4992464fb966cbed908d))
+
 ## [1.3.0-dev.3](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-12-16)
 
 ### ✨ New Features
