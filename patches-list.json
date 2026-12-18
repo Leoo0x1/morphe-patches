@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.2.0",
+  "version": "1.3.0-dev.4",
   "patches": [
     {
       "name": "Block telemetry and AI hosts",
@@ -49,6 +49,33 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Braze SDK",
+      "description": "Prevents Braze from being configured even if the server enables its feature switch by renaming the switch key at every call site, makes the custom event logger a no-op, and disables the Braze WebView, Content Cards, push trampoline and push receiver manifest components.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -138,6 +165,60 @@
       "options": []
     },
     {
+      "name": "Disable Datadog logging in ScribeUp",
+      "description": "Stops ScribeUp (X Money) from initialising the Datadog logs SDK and makes its log and exception helpers no-ops, so subscription and payment job details are no longer sent to Datadog.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Firebase Analytics, Performance and Sessions",
+      "description": "Adds false manifest collection flags for Firebase Analytics, Performance and Sessions, matching the existing disabled Crashlytics flag. FCM push notifications and Firebase Installations keep working.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable Google Primes telemetry",
       "description": "Stops Pixel Camera's Google Primes stack from initialising its metric collectors, logging network and app events, transmitting Clearcut metric snapshots (including lifeboat crash uploads) and capturing native crashes. The camera still captures and processes photos normally.",
       "default": true,
@@ -157,6 +238,60 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 37,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Google SSP and GMA ads",
+      "description": "Forces X's Google SSP ad decision to Disabled, disables the DSP and mock-ad flags, and skips MobileAds initialisation so no ad units are requested even if the server changes the feature switch. Local SSP diagnostic, immersive and paid-event/slot-fate scribe switches are turned off too.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Grok analytics",
+      "description": "Stops Grok and Xlite analytics events from being sent to X Scribe and grok.com/_data/v1/analytics. Grok chat and voice continue to use their own API and websocket paths.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -219,6 +354,33 @@
       "options": []
     },
     {
+      "name": "Disable X Scribe telemetry upload",
+      "description": "Stops X's own telemetry from being uploaded by returning Worker success from ScribesWorker before any batch is sent to api.x.com/1.1/jot/client_event. Local defaults for Scribe, Perftown sampling, control-tower probes and session logging are also disabled.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable app backup",
       "description": "Turns off Android backup and removes Pixel Camera's custom backup agent, so its settings, databases and serialised camera data can no longer be uploaded through cloud backup or copied during device transfer.",
       "default": true,
@@ -265,6 +427,33 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable installed app inventory",
+      "description": "Stops X from scanning for ~90 social, crypto, finance and AI apps and uploading the installed-app inventory to write_user_installed_apps. The 86 matching package-visibility queries are removed so the packages are not visible to the app at all.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -354,6 +543,33 @@
       "options": []
     },
     {
+      "name": "Disable promoted ad logging",
+      "description": "Stops PromotedContentLogger from draining its local queue or POSTing promoted ad impressions, clicks and video events to promoted_content/log.json, and turns off its local feature-switch default. First-party promoted posts still render.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable screenshot detection",
       "description": "Stops Discord from watching MediaStore for screenshots, so it no longer reads the names, paths and dates of images in shared storage.",
       "default": true,
@@ -400,6 +616,60 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable media downloads",
+      "description": "Adds Save Photo / Save Video / Save GIF for all post, viewer and gallery media by forcing isDownloadable true, downloads photos at 4096px instead of ?name=large, bypasses the Premium gate on the video tab's Download Video action and skips the Premium watermarked-video path.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enforce HTTPS",
+      "description": "Turns off cleartext traffic and adds a network security config that only trusts system CAs and denies cleartext for all hosts, closing any accidental http:// fallback. X's pinned HTTPS API and CDN traffic is not affected.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]
@@ -578,6 +848,60 @@
       "options": []
     },
     {
+      "name": "Remove device-risk package queries",
+      "description": "Removes the 339 manifest package-visibility queries X uses to probe for VPNs, GPS spoofers, emulators and root managers, so those packages are hidden from the app. A real tradeoff: X's local root/VPN/emulator detection no longer sees those packages.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove legacy permissions",
+      "description": "Removes eight legacy declarations: external storage read/write (already capped at API 32/28), Bluetooth (capped at API 30), Samsung and OPPO launcher badge/settings permissions and alarm scheduling. Nothing used on Android 10+.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Remove privacy-invasive permissions",
       "description": "Removes the permissions Discord only needs for contact sync, advertising ID, install attribution, the in-call overlay and OEM cross-app data access. Reading contacts, the advertising ID and the install referrer then fail closed.",
       "default": true,
@@ -624,6 +948,60 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": 37,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove privacy-invasive permissions",
+      "description": "Removes 13 permissions X only needs for advertising ID, Privacy Sandbox, install attribution, promoted notifications, location, contacts, calendar, phone state, screenshot detection and overlay access. Core timeline, DMs, posting, media and push notifications keep working.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove promoted posts and ads",
+      "description": "Filters X's first-party promoted posts, RTB image ads, promoted trends and promoted event summaries out of every timeline, including items nested in timeline modules, before they reach the UI. Server-delivered ads are removed while normal timeline items keep working.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "X (Twitter)",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.51.0-prod.01",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 29,
               "description": null
             }
           ]

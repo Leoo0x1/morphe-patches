@@ -1,3 +1,27 @@
+## [1.3.0-dev.4](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* **twitter:** filter promoted ads nested in timeline modules ([a40d36a](https://github.com/Leoo0x1/morphe-patches/commit/a40d36ad8f1d0cd6f1df4992464fb966cbed908d))
+
+## [1.3.0-dev.3](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.2...v1.3.0-dev.3) (2026-12-16)
+
+### ✨ New Features
+
+* **twitter:** remove first-party promoted posts and ads ([47c4eb9](https://github.com/Leoo0x1/morphe-patches/commit/47c4eb909eeb3bce77a1013b9a70f0919e4fbf3f))
+
+## [1.3.0-dev.2](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.1...v1.3.0-dev.2) (2026-12-16)
+
+### 🐛 Bug Fixes
+
+* **twitter:** remove Castle patch that blocks login ([9e31e30](https://github.com/Leoo0x1/morphe-patches/commit/9e31e307e07567a4264dd5ad8d2c2cbf84170e34))
+
+## [1.3.0-dev.1](https://github.com/Leoo0x1/morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-16)
+
+### ✨ New Features
+
+* **twitter:** add X (Twitter) privacy, telemetry and download patches ([07897ab](https://github.com/Leoo0x1/morphe-patches/commit/07897aba90d2063349c81b99c0ce1866f3cb2127))
+
 ## [1.2.0](https://github.com/Leoo0x1/morphe-patches/compare/v1.1.0...v1.2.0) (2026-12-15)
 
 ### ✨ New Features

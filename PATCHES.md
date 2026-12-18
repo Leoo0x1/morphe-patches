@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.2.0** (`main`) · **24 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.3.0-dev.4** (`dev`) · **38 patches** across **3 apps** · back to [README](README.md)
 
 ---
 
@@ -42,6 +42,29 @@
 | **Harden exported components** | Stops other apps from accessing Pixel Camera's exported debug providers, Pact camera server, Wear remote control, ProcessingBoost/retail demo services and store marketing deep-link alias. The components keep working inside the app. |
 | **Open gallery instead of Google Photos** | Makes the thumbnail and review-photo buttons open the system image gallery instead of requiring Google Photos. A plain implicit VIEW intent with MIME type image/jpeg shows Android's Open-with resolver with Just once / Always, remembers the chosen gallery, and opens the gallery's all-media browser with photos and videos, so the Photos required dialog no longer appears. |
 | **Remove privacy-invasive permissions** | Removes 19 permissions Pixel Camera only needs for geotagging, nearby Wi-Fi/local network features, Wear casting, the Sideline HAL updater, Primes storage metrics, Camera Coach (AICore) and C2PA timestamps. Camera, microphone and media permissions stay so the app still opens and captures normally. |
+
+---
+
+## X (Twitter) (com.twitter.android)
+
+**Supported versions:** `12.51.0-prod.01`
+
+| Patch | Details |
+|---|---|
+| **Disable Braze SDK** | Prevents Braze from being configured even if the server enables its feature switch by renaming the switch key at every call site, makes the custom event logger a no-op, and disables the Braze WebView, Content Cards, push trampoline and push receiver manifest components. |
+| **Disable Datadog logging in ScribeUp** | Stops ScribeUp (X Money) from initialising the Datadog logs SDK and makes its log and exception helpers no-ops, so subscription and payment job details are no longer sent to Datadog. |
+| **Disable Firebase Analytics, Performance and Sessions** | Adds false manifest collection flags for Firebase Analytics, Performance and Sessions, matching the existing disabled Crashlytics flag. FCM push notifications and Firebase Installations keep working. |
+| **Disable Google SSP and GMA ads** | Forces X's Google SSP ad decision to Disabled, disables the DSP and mock-ad flags, and skips MobileAds initialisation so no ad units are requested even if the server changes the feature switch. Local SSP diagnostic, immersive and paid-event/slot-fate scribe switches are turned off too. |
+| **Disable Grok analytics** | Stops Grok and Xlite analytics events from being sent to X Scribe and grok.com/_data/v1/analytics. Grok chat and voice continue to use their own API and websocket paths. |
+| **Disable X Scribe telemetry upload** | Stops X's own telemetry from being uploaded by returning Worker success from ScribesWorker before any batch is sent to api.x.com/1.1/jot/client_event. Local defaults for Scribe, Perftown sampling, control-tower probes and session logging are also disabled. |
+| **Disable installed app inventory** | Stops X from scanning for ~90 social, crypto, finance and AI apps and uploading the installed-app inventory to write_user_installed_apps. The 86 matching package-visibility queries are removed so the packages are not visible to the app at all. |
+| **Disable promoted ad logging** | Stops PromotedContentLogger from draining its local queue or POSTing promoted ad impressions, clicks and video events to promoted_content/log.json, and turns off its local feature-switch default. First-party promoted posts still render. |
+| **Enable media downloads** | Adds Save Photo / Save Video / Save GIF for all post, viewer and gallery media by forcing isDownloadable true, downloads photos at 4096px instead of ?name=large, bypasses the Premium gate on the video tab's Download Video action and skips the Premium watermarked-video path. |
+| **Enforce HTTPS** | Turns off cleartext traffic and adds a network security config that only trusts system CAs and denies cleartext for all hosts, closing any accidental http:// fallback. X's pinned HTTPS API and CDN traffic is not affected. |
+| **Remove device-risk package queries** | Removes the 339 manifest package-visibility queries X uses to probe for VPNs, GPS spoofers, emulators and root managers, so those packages are hidden from the app. A real tradeoff: X's local root/VPN/emulator detection no longer sees those packages. |
+| **Remove legacy permissions** | Removes eight legacy declarations: external storage read/write (already capped at API 32/28), Bluetooth (capped at API 30), Samsung and OPPO launcher badge/settings permissions and alarm scheduling. Nothing used on Android 10+. |
+| **Remove privacy-invasive permissions** | Removes 13 permissions X only needs for advertising ID, Privacy Sandbox, install attribution, promoted notifications, location, contacts, calendar, phone state, screenshot detection and overlay access. Core timeline, DMs, posting, media and push notifications keep working. |
+| **Remove promoted posts and ads** | Filters X's first-party promoted posts, RTB image ads, promoted trends and promoted event summaries out of every timeline, including items nested in timeline modules, before they reach the UI. Server-delivered ads are removed while normal timeline items keep working. |
 
 ---
 
