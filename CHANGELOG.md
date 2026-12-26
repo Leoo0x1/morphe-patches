@@ -1,3 +1,9 @@
+## [1.3.0-dev.7](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.6...v1.3.0-dev.7) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* **microg:** refresh cached push tokens after GmsCore change ([d585f4a](https://github.com/Leoo0x1/morphe-patches/commit/d585f4a28a902537312b7b187c8787f773c6ecbc))
+
 ## [1.3.0-dev.6](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.5...v1.3.0-dev.6) (2026-12-26)
 
 ### 🐛 Bug Fixes
