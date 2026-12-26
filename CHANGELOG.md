@@ -1,3 +1,9 @@
+## [1.3.0-dev.5](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.4...v1.3.0-dev.5) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* **microg:** target Morphe MicroG 8.0 package name ([6d5f6dc](https://github.com/Leoo0x1/morphe-patches/commit/6d5f6dceec1fa99122408b57f10d4b065f1191da))
+
 ## [1.3.0-dev.4](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.3...v1.3.0-dev.4) (2026-12-16)
 
 ### 🐛 Bug Fixes
