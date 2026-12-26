@@ -10,6 +10,7 @@ package app.leoo0x1.patches.all.misc.gms
 internal val GMS_NAMES = setOf(
     "com.google.android.c2dm.intent.RECEIVE",
     "com.google.android.c2dm.intent.REGISTER",
+    "com.google.android.c2dm.intent.REGISTRATION",
     "com.google.android.c2dm.intent.UNREGISTER",
     "com.google.android.c2dm.permission.RECEIVE",
     "com.google.android.c2dm.permission.SEND",
