@@ -11,8 +11,8 @@ import app.morphe.patcher.patch.resourceXml
 import app.morphe.patcher.string
 import java.security.MessageDigest
 
-/** microG RE registers its services under this vendor group instead of "com.google". */
-private const val MICROG_VENDOR_GROUP_ID = "app.revanced"
+/** Morphe MicroG 8.0 and later registers its services under this vendor group instead of "com.google". */
+private const val MICROG_VENDOR_GROUP_ID = "app.morphe"
 private const val MICROG_PACKAGE_NAME = "$MICROG_VENDOR_GROUP_ID.android.gms"
 
 /**
@@ -49,8 +49,8 @@ private fun originalSignatureSha1(): String? =
 @Suppress("unused")
 val microGSupportPatch = patch(
     name = "MicroG support",
-    description = "Redirects Play services to microG RE, so the app uses microG on devices " +
-        "without Google Play services. microG RE must be installed.\n" +
+    description = "Redirects Play services to Morphe MicroG, so the app uses microG on devices " +
+        "without Google Play services. Morphe MicroG must be installed.\n" +
         "Apps that refuse to run without the original Play services signature may need " +
         "their own patch as well.",
     // Universal patches are not enabled by default. An app without Play services

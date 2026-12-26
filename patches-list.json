@@ -733,7 +733,7 @@
     },
     {
       "name": "MicroG support",
-      "description": "Redirects Play services to microG RE, so the app uses microG on devices without Google Play services. microG RE must be installed.\nApps that refuse to run without the original Play services signature may need their own patch as well.",
+      "description": "Redirects Play services to Morphe MicroG, so the app uses microG on devices without Google Play services. Morphe MicroG must be installed.\nApps that refuse to run without the original Play services signature may need their own patch as well.",
       "default": false,
       "category": null,
       "compatiblePackages": null,

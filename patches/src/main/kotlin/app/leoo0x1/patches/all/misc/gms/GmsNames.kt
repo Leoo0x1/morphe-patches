@@ -1,7 +1,7 @@
 package app.leoo0x1.patches.all.misc.gms
 
 /**
- * Play services names that microG RE registers under its own vendor group instead of "com.google":
+ * Play services names that Morphe MicroG registers under its own vendor group instead of "com.google":
  * push and Play services permissions, intent actions and content provider authorities.
  *
  * Class and interface names are intentionally not listed, microG answers to those unchanged.

@@ -7,8 +7,8 @@ Morphe patches for apps I use.
 Patches for apps I like.
 
 Currently one universal patch, **MicroG support**: it redirects Google Play services to
-[microG RE](https://github.com/MorpheApp/MicroG-RE), so apps work on devices without Google
-Play services (for example GrapheneOS). microG RE must be installed, with Cloud Messaging turned on
+[Morphe MicroG](https://github.com/MorpheApp/MicroG-RE), so apps work on devices without Google
+Play services (for example GrapheneOS). Morphe MicroG must be installed, with Cloud Messaging turned on
 for push notifications. Every app that uses Play services needs its own patched APK, only the
 patched app talks to microG.
 
