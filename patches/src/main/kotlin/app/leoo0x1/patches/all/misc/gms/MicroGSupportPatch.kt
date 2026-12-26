@@ -1,5 +1,6 @@
 package app.leoo0x1.patches.all.misc.gms
 
+import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.StringComparisonType
 import app.morphe.patcher.patch.InstallerType
 import app.morphe.patcher.patch.PatchAvailability
@@ -9,6 +10,7 @@ import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.replaceStrings
 import app.morphe.patcher.patch.resourceXml
 import app.morphe.patcher.string
+import app.morphe.patcher.util.returnEarly
 import java.security.MessageDigest
 
 /** Morphe MicroG 8.0 and later registers its services under this vendor group instead of "com.google". */
@@ -16,10 +18,35 @@ private const val MICROG_VENDOR_GROUP_ID = "app.morphe"
 private const val MICROG_PACKAGE_NAME = "$MICROG_VENDOR_GROUP_ID.android.gms"
 
 /**
- * Package names that microG answers to under its own name. They are replaced exactly,
- * because the same prefix is also part of class and interface names, which stay untouched.
+ * Google Play services availability check. It verifies the Play services package signature,
+ * which microG cannot pass because it is not signed by Google. Returning success avoids
+ * SERVICE_INVALID and lets the app connect to microG.
+ * The fingerprint follows shared/misc/gms of MorpheApp/morphe-patches (GPLv3).
+ */
+private object GooglePlayServicesAvailabilityFingerprint : Fingerprint(
+    returnType = "I",
+    parameters = listOf("L", "I"),
+    filters = listOf(
+        string("MetadataValueReader"),
+        string("This should never happen."),
+        string("com.google.android.gms"),
+    ),
+)
+
+/** App-level "Google Play Services not available" check, when the app has one. */
+private object ServiceCheckFingerprint : Fingerprint(
+    returnType = "V",
+    parameters = listOf("L", "I"),
+    strings = listOf("Google Play Services not available"),
+)
+
+/**
+ * Package names and the Google account type that microG answers to under its own name.
+ * They are replaced exactly, because the same prefix is also part of class and interface
+ * names, which stay untouched.
  */
 private val GMS_PACKAGES = setOf(
+    "com.google",
     "com.google.android.gms",
     "com.google.android.gsf",
     "com.google.android.c2dm",
@@ -65,6 +92,10 @@ val microGSupportPatch = patch(
     }
 
     execute {
+        // The Google-signed Play services check always fails for microG, so skip it.
+        GooglePlayServicesAvailabilityFingerprint.methodOrNull?.returnEarly(0)
+        ServiceCheckFingerprint.methodOrNull?.returnEarly()
+
         // Point every Play services package, permission, action and authority at microG.
         val replaced = replaceStrings(
             GMS_PACKAGES.map { string(it) } +
