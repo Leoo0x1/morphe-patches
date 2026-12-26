@@ -1,3 +1,9 @@
+## [1.3.0-dev.6](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.5...v1.3.0-dev.6) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* **microg:** bypass Play services signature check ([da8e810](https://github.com/Leoo0x1/morphe-patches/commit/da8e81092a098a27f21984e8ae0870e104e15271))
+
 ## [1.3.0-dev.5](https://github.com/Leoo0x1/morphe-patches/compare/v1.3.0-dev.4...v1.3.0-dev.5) (2026-12-26)
 
 ### 🐛 Bug Fixes
